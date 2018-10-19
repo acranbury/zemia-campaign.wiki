@@ -5,16 +5,19 @@ The island is roughly 100 miles in length and 50 miles wide, with a few bays and
 h2. Places of Interest
 
 h4. Cities
+
 [[Silverfield]]  
 [[Haverton]]  
 [[Drummond's Point]]  
 [[Shipmaker Bay]]  
 
 h4. Non-Human Settlements
+
 [[Aerandir's Hut]]  
 [[Ruins of Elven City]]  
 
 h4. Other
+
 [[Swamplands]]  
 [[Great Tree]]  
 [[Hag Hut]]  
