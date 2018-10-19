@@ -1,0 +1,9 @@
+Zhestok is one of two main continents on the world of Zemia, along with [[Drakon]]. It is the home continent of the human race, and is largely overrun with monsters in non-developed areas. 
+
+h2. Major Cities
+
+[[Windy Cove]]  
+[[Wightmarsh]]  
+[[Westhaven]]  
+[[Greymeadow]]  
+[[Snowmount]]  
