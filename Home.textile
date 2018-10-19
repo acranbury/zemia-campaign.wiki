@@ -1,5 +1,20 @@
-h2. Welcome to Zemia.
+h3. Welcome to Zemia!
 
-      I hope you enjoy your stay!
+Explore the beautiful forests of Drakon, or the harsh wilderness of Zhestok. Mountains and rivers, fields and deserts, marshes and caves! Loathsome monsters lurking in the shadows, thirsting for blood. Wondrous magical creatures and items to aid you in your struggle. 
 
-      Click [[Main Page | here]] for the main page of the wiki. Feel free to flesh out the page on your character, ideally find a picture to use so we have a better idea of the appearance of them.
+Will you aid the humans in their quest for racial glory? Or search for answers to the mystery of Anya's disappearance? Can you find treasures in the ruins of Drakon's former splendour? Regardless of your path, you are sure to etch your legacy into Zemia itself!
+
+h3. Places
+
+[[The Isle of Mists]]
+[[Drakon]]
+[[Zhestok]]
+
+h3. Characters
+
+[[Party]]
+[[NPCs]]
+
+h3. HTML and Textile
+
+To style things how you want, we use a simple formatting language called <a href="http://redcloth.org/hobix.com/textile/">Textile</a>.  Textile is easy to learn and simultaneously allows for lots of customization.
