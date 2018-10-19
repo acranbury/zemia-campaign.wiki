@@ -1,6 +1,6 @@
 Drakon is one of the two major continents on Zemia, the other being [[Zhestok]]. 
 
-h3. Major Cities
+h2. Major Cities
 
 [[Lastport]]  
 [[Elvenhome]]  
@@ -9,7 +9,7 @@ h3. Major Cities
 [[Dhemet]]  
 [[Khoret]]  
 
-h3. Major Ruins
+h2. Major Ruins
 
 [[Brynmost]]  
 [[Brastlewark]]  
